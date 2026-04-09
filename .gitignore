@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.mp4
+*.avi
+datasets/
+*.onnx
+*.pkl
+.idea/
+.vscode/
